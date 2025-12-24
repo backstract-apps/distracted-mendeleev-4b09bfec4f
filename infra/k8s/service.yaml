@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: distracted-mendeleev-4b09bfec4f-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: distracted-mendeleev-4b09bfec4f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
